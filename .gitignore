@@ -1,0 +1,25 @@
+# openclaw runtime state (sessions, db, .env, gateway token)
+veronicaQ_v1/
+
+# upstream openclaw clone — re-clone with: git clone https://github.com/openclaw/openclaw src
+src/
+
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Python / Node
+__pycache__/
+*.pyc
+node_modules/

@@ -1,0 +1,3 @@
+#!/bin/bash
+export OPENCLAW_STATE_DIR="$(cd "$(dirname "$0")" && pwd)/veronicaQ_v1"
+exec openclaw "$@"
